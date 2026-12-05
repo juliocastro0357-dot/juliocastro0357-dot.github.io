@@ -15,24 +15,62 @@
 
   <rect width="1200" height="630" fill="url(#bgOg)"/>
   <rect width="1200" height="630" fill="url(#gridOg)"/>
-  <polygon points="820,0 1200,0 1200,630 610,630" fill="url(#gradOg)" fill-opacity="0.18"/>
-  <polygon points="960,0 1200,0 1200,630 750,630" fill="#01BCFD" fill-opacity="0.14"/>
+  <polygon points="820,0 1200,0 1200,630 610,630" fill="url(#gradOg)" fill-opacity="0.16"/>
+  <polygon points="960,0 1200,0 1200,630 750,630" fill="#01BCFD" fill-opacity="0.12"/>
 
-  <!-- Marco superior -->
-  <text x="88" y="130" fill="#01BCFD" font-family="Montserrat, Helvetica Neue, Arial, sans-serif" font-weight="700" font-size="22" letter-spacing="5">// SOLUCIONES DIGITALES</text>
+  <!-- Tarjeta clara para el logotipo oficial -->
+  <rect x="656" y="76" width="478" height="192" rx="22" fill="#FFFFFF"/>
 
-  <!-- Marca -->
-  <text x="88" y="255" font-family="Montserrat, Helvetica Neue, Arial, sans-serif" font-weight="800" font-style="italic" font-size="96" letter-spacing="-2">
+  <!-- Logotipo oficial SoffCreative -->
+  <svg x="680" y="95" width="430" height="154" viewBox="0 0 1200 430" preserveAspectRatio="xMidYMid meet">
+  <defs>
+    <linearGradient id="gradS" x1="0%" y1="100%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#050F24"/>
+      <stop offset="55%" stop-color="#081C44"/>
+      <stop offset="100%" stop-color="#07132D"/>
+    </linearGradient>
+    <linearGradient id="gradC" x1="15%" y1="85%" x2="85%" y2="15%">
+      <stop offset="0%" stop-color="#0038C7"/>
+      <stop offset="48%" stop-color="#0066FF"/>
+      <stop offset="100%" stop-color="#00C8FF"/>
+    </linearGradient>
+    <linearGradient id="gradCreative" x1="0%" y1="100%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#0036B8"/>
+      <stop offset="55%" stop-color="#0055E6"/>
+      <stop offset="100%" stop-color="#0095FF"/>
+    </linearGradient>
+    <linearGradient id="gradArco" x1="0%" y1="50%" x2="100%" y2="50%">
+      <stop offset="0%" stop-color="#00B8FF"/>
+      <stop offset="55%" stop-color="#0055E6"/>
+      <stop offset="100%" stop-color="#0088FF"/>
+    </linearGradient>
+  </defs>
+  <path fill="url(#gradS)" d="M 498 18 L 652 18 C 626 36 602 58 586 78 L 484 78 C 464 78 455 88 455 100 C 455 113 465 121 486 121 L 542 121 C 586 121 606 146 598 179 C 590 212 556 232 508 232 L 354 232 L 402 174 L 510 174 C 528 174 538 165 538 153 C 538 141 527 134 508 134 L 454 134 C 410 134 391 107 400 72 C 409 37 446 18 498 18 Z"/>
+  <path fill="url(#gradC)" d="M 720 18 L 848 18 L 794 78 L 716 78 C 678 78 654 101 645 129 L 606 163 C 608 146 604 129 592 117 C 608 56 658 18 720 18 Z"/>
+  <path fill="url(#gradC)" d="M 643 145 C 646 164 664 174 696 174 L 832 174 L 806 213 C 797 226 782 232 764 232 L 678 232 C 643 232 618 216 607 192 C 586 213 563 227 540 232 C 574 209 609 177 643 145 Z"/>
+  <g font-family="'Montserrat', 'Poppins', 'Inter', 'Helvetica Neue', Arial, sans-serif" font-weight="800" font-size="94" letter-spacing="-2.5">
+    <text x="260" y="330" fill="#07132D" font-style="italic">Soff</text>
+    <text x="454" y="330" fill="url(#gradCreative)" font-style="italic">Creative</text>
+  </g>
+  <text x="600" y="378" text-anchor="middle" font-family="'Montserrat', 'Inter', 'Helvetica Neue', Arial, sans-serif" font-weight="700" font-size="25" letter-spacing="11" fill="#07132D">SOLUCIONES DIGITALES</text>
+  <path fill="url(#gradArco)" d="M 392 422 Q 602 372 806 408 Q 602 387 392 422 Z"/>
+</svg>
+
+  <!-- Etiqueta superior -->
+  <text x="84" y="125" fill="#01BCFD" font-family="Montserrat, Helvetica Neue, Arial, sans-serif" font-weight="700" font-size="22" letter-spacing="5">// SOLUCIONES DIGITALES</text>
+
+  <!-- Título principal -->
+  <text x="84" y="218" font-family="Montserrat, Helvetica Neue, Arial, sans-serif" font-weight="800" font-style="italic" font-size="78" letter-spacing="-2">
     <tspan fill="#FFFFFF">Soff</tspan><tspan fill="#01BCFD">Creative</tspan>
   </text>
 
   <!-- Eslogan -->
-  <text x="88" y="340" fill="#FFFFFF" font-family="Montserrat, Helvetica Neue, Arial, sans-serif" font-weight="700" font-size="44">Ideas que conectan.</text>
+  <text x="84" y="312" fill="#FFFFFF" font-family="Montserrat, Helvetica Neue, Arial, sans-serif" font-weight="700" font-size="42">Ideas que conectan.</text>
 
-  <!-- Propuesta -->
-  <text x="88" y="405" fill="#D9E1F1" font-family="Montserrat, Helvetica Neue, Arial, sans-serif" font-weight="400" font-size="26">Desarrollo web a medida • Identidad digital • SEO • Estrategia</text>
+  <!-- Servicios -->
+  <text x="84" y="382" fill="#D9E1F1" font-family="Montserrat, Helvetica Neue, Arial, sans-serif" font-weight="400" font-size="25">Desarrollo web a medida • Identidad digital • SEO • Estrategia</text>
 
-  <!-- Barra inferior -->
-  <rect x="88" y="476" width="220" height="8" rx="4" fill="url(#gradOg)"/>
-  <text x="88" y="545" fill="#8FB3E2" font-family="Montserrat, Helvetica Neue, Arial, sans-serif" font-weight="600" font-size="22">juliocastro0357-dot.github.io</text>
+  <!-- Pie de tarjeta -->
+  <rect x="84" y="458" width="220" height="8" rx="4" fill="url(#gradOg)"/>
+  <text x="84" y="532" fill="#8FB3E2" font-family="Montserrat, Helvetica Neue, Arial, sans-serif" font-weight="600" font-size="22">juliocastro0357-dot.github.io</text>
 </svg>
