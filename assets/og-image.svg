@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" width="1200" height="630">
+  <defs>
+    <linearGradient id="bgOg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#192338"/>
+      <stop offset="100%" stop-color="#1E2E4F"/>
+    </linearGradient>
+    <linearGradient id="gradOg" x1="0%" y1="100%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#0164FB"/>
+      <stop offset="100%" stop-color="#01BCFD"/>
+    </linearGradient>
+    <pattern id="gridOg" width="32" height="32" patternUnits="userSpaceOnUse">
+      <circle cx="3" cy="3" r="1.8" fill="#8FB3E2" fill-opacity="0.22"/>
+    </pattern>
+  </defs>
+
+  <rect width="1200" height="630" fill="url(#bgOg)"/>
+  <rect width="1200" height="630" fill="url(#gridOg)"/>
+  <polygon points="820,0 1200,0 1200,630 610,630" fill="url(#gradOg)" fill-opacity="0.18"/>
+  <polygon points="960,0 1200,0 1200,630 750,630" fill="#01BCFD" fill-opacity="0.14"/>
+
+  <!-- Marco superior -->
+  <text x="88" y="130" fill="#01BCFD" font-family="Montserrat, Helvetica Neue, Arial, sans-serif" font-weight="700" font-size="22" letter-spacing="5">// SOLUCIONES DIGITALES</text>
+
+  <!-- Marca -->
+  <text x="88" y="255" font-family="Montserrat, Helvetica Neue, Arial, sans-serif" font-weight="800" font-style="italic" font-size="96" letter-spacing="-2">
+    <tspan fill="#FFFFFF">Soff</tspan><tspan fill="#01BCFD">Creative</tspan>
+  </text>
+
+  <!-- Eslogan -->
+  <text x="88" y="340" fill="#FFFFFF" font-family="Montserrat, Helvetica Neue, Arial, sans-serif" font-weight="700" font-size="44">Ideas que conectan.</text>
+
+  <!-- Propuesta -->
+  <text x="88" y="405" fill="#D9E1F1" font-family="Montserrat, Helvetica Neue, Arial, sans-serif" font-weight="400" font-size="26">Desarrollo web a medida • Identidad digital • SEO • Estrategia</text>
+
+  <!-- Barra inferior -->
+  <rect x="88" y="476" width="220" height="8" rx="4" fill="url(#gradOg)"/>
+  <text x="88" y="545" fill="#8FB3E2" font-family="Montserrat, Helvetica Neue, Arial, sans-serif" font-weight="600" font-size="22">juliocastro0357-dot.github.io</text>
+</svg>
