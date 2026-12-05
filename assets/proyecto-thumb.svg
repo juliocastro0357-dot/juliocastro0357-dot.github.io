@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 260" width="480" height="260" role="img" aria-label="Vista previa de proyecto web">
+  <defs>
+    <linearGradient id="pGrad" x1="0%" y1="100%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#0164FB"/>
+      <stop offset="100%" stop-color="#01BCFD"/>
+    </linearGradient>
+  </defs>
+  <rect width="480" height="260" rx="14" fill="#192338"/>
+  <polygon points="310,0 480,0 480,260 210,260" fill="url(#pGrad)" fill-opacity="0.22"/>
+  <rect x="28" y="26" width="424" height="208" rx="12" fill="#1E2E4F" stroke="#31487A" stroke-width="1.5"/>
+  <rect x="28" y="26" width="424" height="30" rx="12" fill="#192338"/>
+  <circle cx="48" cy="41" r="4" fill="#01BCFD"/>
+  <circle cx="62" cy="41" r="4" fill="#0164FB"/>
+  <circle cx="76" cy="41" r="4" fill="#8FB3E2"/>
+  <rect x="50" y="78" width="150" height="14" rx="5" fill="#FFFFFF"/>
+  <rect x="50" y="102" width="230" height="10" rx="5" fill="#8FB3E2" fill-opacity="0.75"/>
+  <rect x="50" y="122" width="190" height="10" rx="5" fill="#8FB3E2" fill-opacity="0.5"/>
+  <rect x="50" y="152" width="104" height="28" rx="8" fill="url(#pGrad)"/>
+  <rect x="306" y="78" width="122" height="126" rx="10" fill="#192338" stroke="#01BCFD" stroke-opacity="0.45"/>
+</svg>

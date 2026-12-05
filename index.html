@@ -1,0 +1,554 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>SoffCreative — Ideas que conectan.</title>
+  <link rel="icon" type="image/svg+xml" href="assets/favicon.svg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body data-page="home">
+  <header>
+    <div class="contenedor nav-inner">
+      <a href="index.html" class="marca-link" aria-label="SoffCreative, Soluciones digitales">
+        <img src="assets/logo-soffcreative.svg" alt="SoffCreative, Soluciones digitales" class="logo-header" onerror="this.style.display='none'; document.getElementById('logo-fb').style.display='inline';" />
+        <span id="logo-fb" class="marca-fallback" style="display:none;">Soff<span>Creative</span></span>
+      </a>
+      <nav aria-label="Navegación principal">
+        <a href="#servicios" data-i18n="nav_services">Servicios</a>
+        <a href="#proyectos" data-i18n="nav_projects">Proyectos</a>
+        <a href="#nosotros" data-i18n="nav_about">Nosotros</a>
+        <a href="#contacto" data-i18n="nav_contact">Contacto</a>
+        <div class="lang-switch" role="group" aria-label="Idioma / Language">
+          <button type="button" class="lang-btn" data-set-lang="es" aria-pressed="true">ES</button>
+          <button type="button" class="lang-btn" data-set-lang="en" aria-pressed="false">EN</button>
+        </div>
+        <a id="btn-wa-directo" href="#contacto" target="_blank" rel="noopener noreferrer" class="btn-wa">WhatsApp</a>
+        <a href="#contacto" class="btn-primario" data-i18n="nav_quote">Cotiza tu proyecto</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="contenedor hero-grid">
+        <div class="hero-texto">
+          <span class="etiqueta" data-i18n="hero_tag">// SOLUCIONES DIGITALES</span>
+          <h1 data-i18n="hero_title">Ideas que conectan.</h1>
+          <p data-i18n="hero_desc">
+            Construimos sitios web a medida, identidad visual y estrategias digitales
+            claras para que tu negocio destaque y crezca con bases sólidas.
+          </p>
+          <div class="acciones">
+            <a href="#contacto" class="btn-primario" data-i18n="hero_cta_1">Cotiza tu proyecto</a>
+            <a href="#proyectos" class="btn-secundario" data-i18n="hero_cta_2">Ver muestra de proyectos</a>
+          </div>
+        </div>
+        <div class="hero-visual">
+          <img src="assets/hero-visual.svg" alt="Arquitectura web, identidad y rendimiento digital de SoffCreative" />
+        </div>
+      </div>
+    </section>
+
+    <section id="servicios">
+      <div class="contenedor">
+        <div class="section-top">
+          <div class="section-header">
+            <span class="etiqueta" data-i18n="srv_tag">// SERVICIOS</span>
+            <h2 data-i18n="srv_title">Nuestros 8 servicios digitales</h2>
+            <p data-i18n="srv_desc">
+              Desplázate a la izquierda o derecha para explorar cada solución.
+            </p>
+          </div>
+          <div class="controles-desplazamiento" aria-label="Desplazar servicios">
+            <button type="button" class="btn-carrusel" data-carrusel-target="carrusel-servicios" data-dir="-1" aria-label="Servicios a la izquierda">←</button>
+            <button type="button" class="btn-carrusel" data-carrusel-target="carrusel-servicios" data-dir="1" aria-label="Servicios a la derecha">→</button>
+          </div>
+        </div>
+
+        <div id="carrusel-servicios" class="barra-horizontal" tabindex="0" aria-label="Lista horizontal de servicios">
+          <article class="tarjeta-desplazable">
+            <div>
+              <div class="icono-servicio" aria-hidden="true">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#192338" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="16 18 22 12 16 6"/><polyline points="8 6 2 12 8 18"/><line x1="12" y1="4" x2="12" y2="20" stroke="#0164FB"/></svg>
+              </div>
+              <div class="servicio-num" data-i18n="srv_01_num">01 / WEB</div>
+              <h3 data-i18n="srv_01_t">Desarrollo web a medida</h3>
+              <p data-i18n="srv_01_d">Sitios corporativos construidos con código puro, rápidos y responsivos desde 360 px.</p>
+            </div>
+          </article>
+
+          <article class="tarjeta-desplazable">
+            <div>
+              <div class="icono-servicio" aria-hidden="true">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#192338" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="16" rx="3"/><path d="M8 12h8" stroke="#0164FB"/><path d="M12 8v8" stroke="#0164FB"/></svg>
+              </div>
+              <div class="servicio-num" data-i18n="srv_02_num">02 / CONVERSIÓN</div>
+              <h3 data-i18n="srv_02_t">Landing pages de alta conversión</h3>
+              <p data-i18n="srv_02_d">Páginas enfocadas en campaña, claridad de oferta y captura efectiva de prospectos.</p>
+            </div>
+          </article>
+
+          <article class="tarjeta-desplazable">
+            <div>
+              <div class="icono-servicio" aria-hidden="true">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#192338" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="7"/><line x1="21" y1="21" x2="16.65" y2="16.65" stroke="#0164FB"/></svg>
+              </div>
+              <div class="servicio-num" data-i18n="srv_03_num">03 / POSICIONAMIENTO</div>
+              <h3 data-i18n="srv_03_t">SEO técnico on-page</h3>
+              <p data-i18n="srv_03_d">Optimización de estructura, semántica, velocidad y metadata para motores de búsqueda.</p>
+            </div>
+          </article>
+
+          <article class="tarjeta-desplazable">
+            <div>
+              <div class="icono-servicio" aria-hidden="true">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#192338" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 3v18h18"/><polyline points="7 14 11 10 15 13 20 7" stroke="#0164FB"/></svg>
+              </div>
+              <div class="servicio-num" data-i18n="srv_04_num">04 / DIAGNÓSTICO</div>
+              <h3 data-i18n="srv_04_t">Auditorías web y de rendimiento</h3>
+              <p data-i18n="srv_04_d">Revisión técnica, UX y visibilidad para detectar frenos y priorizar mejoras reales.</p>
+            </div>
+          </article>
+
+          <article class="tarjeta-desplazable">
+            <div>
+              <div class="icono-servicio" aria-hidden="true">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#192338" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21s-6-5.33-6-10a6 6 0 1 1 12 0c0 4.67-6 10-6 10z"/><circle cx="12" cy="11" r="2.5" stroke="#0164FB"/></svg>
+              </div>
+              <div class="servicio-num" data-i18n="srv_05_num">05 / LOCAL</div>
+              <h3 data-i18n="srv_05_t">Posicionamiento local y Google Business Profile</h3>
+              <p data-i18n="srv_05_d">Optimización de ficha y presencia local para que te encuentren en búsquedas cercanas.</p>
+            </div>
+          </article>
+
+          <article class="tarjeta-desplazable">
+            <div>
+              <div class="icono-servicio" aria-hidden="true">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#192338" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="18" height="18" rx="4"/><circle cx="12" cy="12" r="3.5" stroke="#0164FB"/></svg>
+              </div>
+              <div class="servicio-num" data-i18n="srv_06_num">06 / MARCA</div>
+              <h3 data-i18n="srv_06_t">Identidad digital y branding</h3>
+              <p data-i18n="srv_06_d">Logotipos, paletas, manuales de identidad y coherencia visual en todos los soportes.</p>
+            </div>
+          </article>
+
+          <article class="tarjeta-desplazable">
+            <div>
+              <div class="icono-servicio" aria-hidden="true">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#192338" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="3" width="16" height="18" rx="2"/><line x1="8" y1="8" x2="16" y2="8" stroke="#0164FB"/><line x1="8" y1="12" x2="16" y2="12"/><line x1="8" y1="16" x2="12" y2="16"/></svg>
+              </div>
+              <div class="servicio-num" data-i18n="srv_07_num">07 / EDITORIAL Y MEDIA</div>
+              <h3 data-i18n="srv_07_t">Diseño editorial y multimedia</h3>
+              <p data-i18n="srv_07_d">Piezas visuales, presentaciones, portafolios y propuestas para negocios y sector creativo/musical.</p>
+            </div>
+          </article>
+
+          <article class="tarjeta-desplazable">
+            <div>
+              <div class="icono-servicio" aria-hidden="true">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#192338" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polygon points="11 5 6 9 2 9 2 15 6 15 11 19 11 5"/><path d="M15.5 8.5a5 5 0 0 1 0 7" stroke="#0164FB"/></svg>
+              </div>
+              <div class="servicio-num" data-i18n="srv_08_num">08 / CAMPAÑAS</div>
+              <h3 data-i18n="srv_08_t">Publicidad estratégica</h3>
+              <p data-i18n="srv_08_d">Estrategia de mensajes, piezas y canales orientados a generar conversaciones de valor.</p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="proyectos" class="oscuro">
+      <div class="contenedor">
+        <div class="section-top">
+          <div class="section-header">
+            <span class="etiqueta" data-i18n="prj_tag">// PROYECTOS</span>
+            <h2 data-i18n="prj_title">Muestra de proyectos realizados</h2>
+            <p data-i18n="prj_desc">
+              Desplázate a los lados para explorar sitios y propuestas digitales de muestra.
+            </p>
+          </div>
+          <div class="controles-desplazamiento" aria-label="Desplazar proyectos">
+            <button type="button" class="btn-carrusel" data-carrusel-target="carrusel-proyectos" data-dir="-1" aria-label="Proyectos a la izquierda">←</button>
+            <button type="button" class="btn-carrusel" data-carrusel-target="carrusel-proyectos" data-dir="1" aria-label="Proyectos a la derecha">→</button>
+          </div>
+        </div>
+
+        <div id="carrusel-proyectos" class="barra-horizontal" tabindex="0" aria-label="Barra horizontal de proyectos">
+          <article class="tarjeta-desplazable">
+            <div>
+              <img src="assets/proyecto-thumb.svg" alt="demo-perdidos-de-sinaloa" class="thumb-proyecto" />
+              <span class="etiqueta-muestra" data-i18n="prj_badge">// MUESTRA WEB</span>
+              <h3>demo-perdidos-de-sinaloa</h3>
+              <p data-i18n="prj_1_d">Sitio de demostración y presencia digital para proyecto musical.</p>
+            </div>
+            <a href="https://demo-perdidos-de-sinaloa.vercel.app" target="_blank" rel="noopener noreferrer" class="enlace-muestra" data-i18n="prj_btn">Ver muestra</a>
+          </article>
+
+          <article class="tarjeta-desplazable">
+            <div>
+              <img src="assets/proyecto-thumb.svg" alt="julio-castro-portafolio" class="thumb-proyecto" />
+              <span class="etiqueta-muestra" data-i18n="prj_badge">// MUESTRA WEB</span>
+              <h3>julio-castro-portafolio</h3>
+              <p data-i18n="prj_2_d">Portafolio profesional de diseño y desarrollo web con enfoque en rendimiento.</p>
+            </div>
+            <a href="https://julio-castro-portafolio.vercel.app" target="_blank" rel="noopener noreferrer" class="enlace-muestra" data-i18n="prj_btn">Ver muestra</a>
+          </article>
+
+          <article class="tarjeta-desplazable">
+            <div>
+              <img src="assets/proyecto-thumb.svg" alt="17-estudio" class="thumb-proyecto" />
+              <span class="etiqueta-muestra" data-i18n="prj_badge">// MUESTRA WEB</span>
+              <h3>17-estudio</h3>
+              <p data-i18n="prj_3_d">Sitio y propuesta digital para estudio creativo con estructura limpia.</p>
+            </div>
+            <a href="https://17-estudio.vercel.app" target="_blank" rel="noopener noreferrer" class="enlace-muestra" data-i18n="prj_btn">Ver muestra</a>
+          </article>
+
+          <article class="tarjeta-desplazable">
+            <div>
+              <img src="assets/proyecto-thumb.svg" alt="17-estudio-kus5" class="thumb-proyecto" />
+              <span class="etiqueta-muestra" data-i18n="prj_badge">// MUESTRA WEB</span>
+              <h3>17-estudio-kus5</h3>
+              <p data-i18n="prj_4_d">Variante de despliegue y presentación visual para estudio creativo.</p>
+            </div>
+            <a href="https://17-estudio-kus5.vercel.app" target="_blank" rel="noopener noreferrer" class="enlace-muestra" data-i18n="prj_btn">Ver muestra</a>
+          </article>
+
+          <article class="tarjeta-desplazable">
+            <div>
+              <img src="assets/proyecto-thumb.svg" alt="sergio-mendivil" class="thumb-proyecto" />
+              <span class="etiqueta-muestra" data-i18n="prj_badge">// MUESTRA WEB</span>
+              <h3>sergio-mendivil</h3>
+              <p data-i18n="prj_5_d">Presencia digital y vitrina web desarrollada a medida.</p>
+            </div>
+            <a href="https://sergio-mendivil.vercel.app" target="_blank" rel="noopener noreferrer" class="enlace-muestra" data-i18n="prj_btn">Ver muestra</a>
+          </article>
+
+          <article class="tarjeta-desplazable">
+            <div>
+              <img src="assets/proyecto-thumb.svg" alt="r-music" class="thumb-proyecto" />
+              <span class="etiqueta-muestra" data-i18n="prj_badge">// MUESTRA WEB</span>
+              <h3>r-music</h3>
+              <p data-i18n="prj_6_d">Plataforma de presentación y difusión para proyecto musical.</p>
+            </div>
+            <a href="https://r-music.vercel.app" target="_blank" rel="noopener noreferrer" class="enlace-muestra" data-i18n="prj_btn">Ver muestra</a>
+          </article>
+
+          <article class="tarjeta-desplazable">
+            <div>
+              <img src="assets/proyecto-thumb.svg" alt="r-music-publishing" class="thumb-proyecto" />
+              <span class="etiqueta-muestra" data-i18n="prj_badge">// MUESTRA WEB</span>
+              <h3>r-music-publishing</h3>
+              <p data-i18n="prj_7_d">Sitio orientado a catálogo editorial y presencia digital musical.</p>
+            </div>
+            <a href="https://r-music-publishing.vercel.app" target="_blank" rel="noopener noreferrer" class="enlace-muestra" data-i18n="prj_btn">Ver muestra</a>
+          </article>
+
+          <article class="tarjeta-desplazable">
+            <div>
+              <img src="assets/proyecto-thumb.svg" alt="cymastudio-site" class="thumb-proyecto" />
+              <span class="etiqueta-muestra" data-i18n="prj_badge">// MUESTRA WEB</span>
+              <h3>cymastudio-site</h3>
+              <p data-i18n="prj_8_d">Sitio web de estudio creativo con enfoque en identidad y diseño digital.</p>
+            </div>
+            <a href="https://cymastudio-site.example.com" target="_blank" rel="noopener noreferrer" class="enlace-muestra" data-i18n="prj_btn">Ver muestra</a>
+          </article>
+
+          <article class="tarjeta-desplazable">
+            <div>
+              <img src="assets/proyecto-thumb.svg" alt="EmyBrand" class="thumb-proyecto" />
+              <span class="etiqueta-muestra" data-i18n="prj_badge">// MUESTRA WEB</span>
+              <h3>EmyBrand</h3>
+              <p data-i18n="prj_9_d">Proyecto de marca y presencia digital orientado a soluciones y estrategia.</p>
+            </div>
+            <a href="https://emybrand.example.com" target="_blank" rel="noopener noreferrer" class="enlace-muestra" data-i18n="prj_btn">Ver muestra</a>
+          </article>
+
+          <article class="tarjeta-desplazable">
+            <div>
+              <img src="assets/proyecto-thumb.svg" alt="FMEntertainment" class="thumb-proyecto" />
+              <span class="etiqueta-muestra" data-i18n="prj_badge">// MUESTRA WEB</span>
+              <h3>FMEntertainment</h3>
+              <p data-i18n="prj_10_d">Sitio y experiencia digital para entretenimiento y marca.</p>
+            </div>
+            <a href="https://fmentertainment.example.com" target="_blank" rel="noopener noreferrer" class="enlace-muestra" data-i18n="prj_btn">Ver muestra</a>
+          </article>
+
+          <article class="tarjeta-desplazable">
+            <div>
+              <img src="assets/proyecto-thumb.svg" alt="Perdidos-De-Sinaloa-Demo" class="thumb-proyecto" />
+              <span class="etiqueta-muestra" data-i18n="prj_badge">// MUESTRA WEB</span>
+              <h3>Perdidos-De-Sinaloa-Demo</h3>
+              <p data-i18n="prj_11_d">Edición de demostración web para proyecto musical.</p>
+            </div>
+            <a href="https://perdidos-de-sinaloa-demo.example.com" target="_blank" rel="noopener noreferrer" class="enlace-muestra" data-i18n="prj_btn">Ver muestra</a>
+          </article>
+
+          <article class="tarjeta-desplazable">
+            <div>
+              <img src="assets/proyecto-thumb.svg" alt="Portafolio" class="thumb-proyecto" />
+              <span class="etiqueta-muestra" data-i18n="prj_badge">// MUESTRA WEB</span>
+              <h3>Portafolio</h3>
+              <p data-i18n="prj_12_d">Muestra de trabajos de diseño, estructura web y desarrollo.</p>
+            </div>
+            <a href="https://portafolio.example.com" target="_blank" rel="noopener noreferrer" class="enlace-muestra" data-i18n="prj_btn">Ver muestra</a>
+          </article>
+
+          <article class="tarjeta-desplazable">
+            <div>
+              <img src="assets/proyecto-thumb.svg" alt="RBMusic" class="thumb-proyecto" />
+              <span class="etiqueta-muestra" data-i18n="prj_badge">// MUESTRA WEB</span>
+              <h3>RBMusic</h3>
+              <p data-i18n="prj_13_d">Sitio web de muestra para identidad y promoción musical.</p>
+            </div>
+            <a href="https://rbmusic.example.com" target="_blank" rel="noopener noreferrer" class="enlace-muestra" data-i18n="prj_btn">Ver muestra</a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="nosotros">
+      <div class="contenedor enfoque-grid">
+        <div class="enfoque-img">
+          <img src="assets/enfoque-visual.svg" alt="Sistema de trabajo integral de SoffCreative" />
+        </div>
+        <div class="enfoque-contenido">
+          <span class="etiqueta" data-i18n="abt_tag">// NOSOTROS</span>
+          <h2 data-i18n="abt_title">Un solo aliado creativo para construir y escalar</h2>
+          <p data-i18n="abt_desc">
+            En SoffCreative reunimos publicidad, marketing digital, diseño gráfico y
+            desarrollo web bajo una misma identidad, trabajando de tú a tú y con claridad
+            en cada etapa.
+          </p>
+          <ul class="lista-pilares">
+            <li data-i18n-html="abt_p1"><strong>01. Diagnóstico y alcance:</strong> definimos objetivos, estructura y prioridades sin rodeos.</li>
+            <li data-i18n-html="abt_p2"><strong>02. Código a medida e identidad:</strong> desarrollamos con rapidez, limpieza y coherencia visual.</li>
+            <li data-i18n-html="abt_p3"><strong>03. Propiedad total:</strong> control claro de tus activos, dominio y entregables.</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- Sección oculta para el cliente: solo visible al abrir el enlace con el token de brief -->
+    <section id="brief-privado" class="brief-privado oculto-cliente" hidden aria-label="Brief de proyecto para cliente">
+      <div class="contenedor">
+        <div class="section-header">
+          <span class="etiqueta" data-i18n="brf_tag">// BRIEF DE PROYECTO</span>
+          <h2 data-i18n="brf_title">Completa los detalles de tu brief</h2>
+          <p data-i18n="brf_desc">
+            Esta sección es privada para clientes invitados. Compártenos los lineamientos de tu proyecto para preparar tu propuesta.
+          </p>
+        </div>
+
+        <div class="brief-card">
+          <form id="form-brief">
+            <div class="brief-grid-2">
+              <div class="campo">
+                <label for="brief-cliente" data-i18n="brf_client">Nombre o empresa</label>
+                <input id="brief-cliente" name="brief-cliente" type="text" required />
+              </div>
+              <div class="campo">
+                <label for="brief-correo" data-i18n="brf_email">Correo de contacto</label>
+                <input id="brief-correo" name="brief-correo" type="email" required />
+              </div>
+            </div>
+
+            <div class="brief-grid-2">
+              <div class="campo">
+                <label for="brief-servicio" data-i18n="brf_service">Servicio requerido</label>
+                <select id="brief-servicio" name="brief-servicio">
+                  <option value="Desarrollo web a medida" data-i18n="srv_01_t">Desarrollo web a medida</option>
+                  <option value="Landing pages de alta conversión" data-i18n="srv_02_t">Landing pages de alta conversión</option>
+                  <option value="SEO técnico on-page" data-i18n="srv_03_t">SEO técnico on-page</option>
+                  <option value="Auditorías web y de rendimiento" data-i18n="srv_04_t">Auditorías web y de rendimiento</option>
+                  <option value="Posicionamiento local y Google Business Profile" data-i18n="srv_05_t">Posicionamiento local y Google Business Profile</option>
+                  <option value="Identidad digital y branding" data-i18n="srv_06_t">Identidad digital y branding</option>
+                  <option value="Diseño editorial y multimedia" data-i18n="srv_07_t">Diseño editorial y multimedia</option>
+                  <option value="Publicidad estratégica" data-i18n="srv_08_t">Publicidad estratégica</option>
+                </select>
+              </div>
+              <div class="campo">
+                <label for="brief-objetivo" data-i18n="brf_goal">Objetivo principal del proyecto</label>
+                <input id="brief-objetivo" name="brief-objetivo" type="text" data-i18n-placeholder="brf_goal_ph" placeholder="Ej. Generar prospectos, presentar marca, lanzamiento..." required />
+              </div>
+            </div>
+
+            <div class="brief-grid-2">
+              <div class="campo">
+                <label for="brief-cta" data-i18n="brf_cta">Acción principal esperada (CTA)</label>
+                <input id="brief-cta" name="brief-cta" type="text" data-i18n-placeholder="brf_cta_ph" placeholder="Ej. Escribir por WhatsApp, enviar formulario, cotizar..." />
+              </div>
+              <div class="campo">
+                <label for="brief-audiencia" data-i18n="brf_audience">Público objetivo y propuesta de valor</label>
+                <input id="brief-audiencia" name="brief-audiencia" type="text" data-i18n-placeholder="brf_audience_ph" placeholder="A quién va dirigido y qué los distingue" />
+              </div>
+            </div>
+
+            <div class="brief-grid-2">
+              <div class="campo">
+                <label for="brief-tono" data-i18n="brf_tone">Idioma, tono y restricciones</label>
+                <input id="brief-tono" name="brief-tono" type="text" data-i18n-placeholder="brf_tone_ph" placeholder="Ej. Español / Inglés, cercano/profesional, qué evitar..." />
+              </div>
+              <div class="campo">
+                <label for="brief-materiales" data-i18n="brf_assets">Estado de contenidos (logo, textos, fotos)</label>
+                <select id="brief-materiales" name="brief-materiales">
+                  <option value="Ya cuento con logotipo, textos y recursos" data-i18n="brf_assets_1">Ya cuento con logotipo, textos y recursos</option>
+                  <option value="Cuento con base parcial, falta redactar o diseñar" data-i18n="brf_assets_2">Cuento con base parcial, falta redactar o diseñar</option>
+                  <option value="Empezamos desde cero" data-i18n="brf_assets_3">Empezamos desde cero</option>
+                </select>
+              </div>
+            </div>
+
+            <div class="brief-grid-2">
+              <div class="campo">
+                <label for="brief-integraciones" data-i18n="brf_int">Canales e integraciones requeridas</label>
+                <input id="brief-integraciones" name="brief-integraciones" type="text" data-i18n-placeholder="brf_int_ph" placeholder="Ej. WhatsApp, formulario, redes, mapa, analítica..." />
+              </div>
+              <div class="campo">
+                <label for="brief-infra" data-i18n="brf_infra">Dominio y hosting</label>
+                <select id="brief-infra" name="brief-infra">
+                  <option value="Ya tengo dominio y hosting activos" data-i18n="brf_infra_1">Ya tengo dominio y hosting activos</option>
+                  <option value="Contrataré dominio y hosting por mi cuenta" data-i18n="brf_infra_2">Contrataré dominio y hosting por mi cuenta</option>
+                  <option value="Aún no lo defino / requiero orientación" data-i18n="brf_infra_3">Aún no lo defino / requiero orientación</option>
+                </select>
+              </div>
+            </div>
+
+            <div class="brief-grid-2">
+              <div class="campo">
+                <label for="brief-aprobador" data-i18n="brf_approver">Persona responsable de aprobaciones</label>
+                <input id="brief-aprobador" name="brief-aprobador" type="text" data-i18n-placeholder="brf_approver_ph" placeholder="Nombre y rol de quien valida avances" />
+              </div>
+              <div class="campo">
+                <label for="brief-post" data-i18n="brf_post">Seguimiento tras el lanzamiento</label>
+                <select id="brief-post" name="brief-post">
+                  <option value="Solo entrega del proyecto acordado" data-i18n="brf_post_1">Solo entrega del proyecto acordado</option>
+                  <option value="Interesa mantenimiento o soporte continuo" data-i18n="brf_post_2">Interesa mantenimiento o soporte continuo</option>
+                  <option value="Interesa continuidad con marketing, SEO o campañas" data-i18n="brf_post_3">Interesa continuidad con marketing, SEO o campañas</option>
+                </select>
+              </div>
+            </div>
+
+            <div class="brief-grid-2">
+              <div class="campo">
+                <label for="brief-tiempos" data-i18n="brf_time">Tiempo estimado o fecha objetivo</label>
+                <input id="brief-tiempos" name="brief-tiempos" type="text" data-i18n-placeholder="brf_time_ph" placeholder="Ej. 3 semanas, lanzamiento próximo mes..." />
+              </div>
+              <div class="campo">
+                <label for="brief-presupuesto" data-i18n="brf_budget">Presupuesto estimado (opcional)</label>
+                <input id="brief-presupuesto" name="brief-presupuesto" type="text" data-i18n-placeholder="brf_budget_ph" placeholder="Rango estimado para el proyecto" />
+              </div>
+            </div>
+
+            <div class="campo">
+              <label for="brief-referencias" data-i18n="brf_refs">Enlaces o referencias visuales (opcional)</label>
+              <input id="brief-referencias" name="brief-referencias" type="text" data-i18n-placeholder="brf_refs_ph" placeholder="Sitios o estilos que te gusten" />
+            </div>
+
+            <div class="campo">
+              <label for="brief-detalles" data-i18n="brf_details">Secciones, funciones clave y notas adicionales</label>
+              <textarea id="brief-detalles" name="brief-detalles" required></textarea>
+            </div>
+
+            <div class="acciones">
+              <button type="submit" class="btn-primario" data-i18n="brf_submit">Enviar brief</button>
+            </div>
+            <p id="estado-brief" class="estado-form" role="status" aria-live="polite"></p>
+          </form>
+        </div>
+      </div>
+    </section>
+
+    <section id="contacto">
+      <div class="contenedor">
+        <div class="section-header">
+          <span class="etiqueta" data-i18n="cnt_tag">// CONTACTO Y WHATSAPP</span>
+          <h2 data-i18n="cnt_title">Cotiza tu proyecto</h2>
+          <p data-i18n="cnt_desc">
+            Completa el formulario para enviar tu solicitud o abrir conversación directa por WhatsApp.
+          </p>
+        </div>
+
+        <div class="contacto-grid">
+          <div class="contacto-form-col">
+            <form id="form-contacto">
+              <div class="campo">
+                <label for="nombre" data-i18n="cnt_name">Nombre completo</label>
+                <input id="nombre" name="nombre" type="text" data-i18n-placeholder="cnt_name_ph" placeholder="Tu nombre o empresa" required />
+              </div>
+              <div class="campo">
+                <label for="correo" data-i18n="cnt_email">Correo electrónico</label>
+                <input id="correo" name="correo" type="email" data-i18n-placeholder="cnt_email_ph" placeholder="nombre@empresa.com" required />
+              </div>
+              <div class="campo">
+                <label for="servicio" data-i18n="cnt_service">Servicio de interés</label>
+                <select id="servicio" name="servicio">
+                  <option value="Desarrollo web a medida" data-i18n="srv_01_t">Desarrollo web a medida</option>
+                  <option value="Landing pages de alta conversión" data-i18n="srv_02_t">Landing pages de alta conversión</option>
+                  <option value="SEO técnico on-page" data-i18n="srv_03_t">SEO técnico on-page</option>
+                  <option value="Auditorías web y de rendimiento" data-i18n="srv_04_t">Auditorías web y de rendimiento</option>
+                  <option value="Posicionamiento local y Google Business Profile" data-i18n="srv_05_t">Posicionamiento local y Google Business Profile</option>
+                  <option value="Identidad digital y branding" data-i18n="srv_06_t">Identidad digital y branding</option>
+                  <option value="Diseño editorial y multimedia" data-i18n="srv_07_t">Diseño editorial y multimedia</option>
+                  <option value="Publicidad estratégica" data-i18n="srv_08_t">Publicidad estratégica</option>
+                </select>
+              </div>
+              <div class="campo">
+                <label for="mensaje" data-i18n="cnt_msg">Detalles del proyecto</label>
+                <textarea id="mensaje" name="mensaje" data-i18n-placeholder="cnt_msg_ph" placeholder="Cuéntanos qué necesitas, tiempos o referencias..."></textarea>
+              </div>
+              <p class="nota-legal-form" data-i18n-html="cnt_legal_note">
+                Al enviar tus datos aceptas nuestro <a href="aviso-privacidad.html">Aviso de Privacidad</a> y los <a href="terminos-condiciones.html">Términos y Condiciones</a>.
+              </p>
+              <div class="acciones">
+                <button type="submit" class="btn-primario" data-i18n="cnt_submit">Enviar solicitud</button>
+              </div>
+              <p id="estado-contacto" class="estado-form" role="status" aria-live="polite"></p>
+            </form>
+          </div>
+
+          <aside class="contacto-info-col" aria-label="Atención directa">
+            <span class="etiqueta" data-i18n="cnt_side_tag">// ATENCIÓN DIRECTA</span>
+            <h3 data-i18n="cnt_side_title">Conversación sin intermediarios</h3>
+            <p data-i18n="cnt_side_desc">
+              Cuéntanos tu idea o el estado actual de tu marca y te orientamos con una
+              propuesta clara en alcance y tiempos.
+            </p>
+            <div class="correo-publico-box">
+              <div style="font-size:0.8rem;color:#8FB3E2;margin-bottom:4px;" data-i18n="cnt_official_mail">CORREO OFICIAL</div>
+              <a href="mailto:info@SoffCreative.com">info@SoffCreative.com</a>
+              <div style="margin-top:10px;">
+                <button type="button" id="btn-copiar-correo" class="btn-secundario" style="width:100%;" data-i18n="cnt_copy_btn">Copiar correo</button>
+                <p id="estado-correo" class="estado-form" style="color:#01BCFD;margin-top:6px;" role="status" aria-live="polite"></p>
+              </div>
+            </div>
+            <a href="aviso-privacidad.html" class="btn-secundario" style="margin-bottom: 10px; width: 100%;" data-i18n="cnt_read_privacy">Leer Aviso de Privacidad</a>
+            <a href="terminos-condiciones.html" class="btn-secundario" style="width: 100%;" data-i18n="cnt_read_terms">Leer Términos y Condiciones</a>
+          </aside>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="contenedor footer-inner">
+      <div class="footer-logo-wrap">
+        <a href="index.html" class="marca-link" aria-label="SoffCreative, Soluciones digitales">
+          <img src="assets/logo-soffcreative-negativo.svg" alt="SoffCreative, Soluciones digitales" />
+        </a>
+        <span style="font-size: 0.92rem; color: #D9E1F1;" data-i18n="footer_tagline">Ideas que conectan.</span>
+      </div>
+      <div class="footer-links">
+        <a href="aviso-privacidad.html" data-i18n="nav_privacy">Aviso de Privacidad</a>
+        <a href="terminos-condiciones.html" data-i18n="nav_terms">Términos y Condiciones</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>

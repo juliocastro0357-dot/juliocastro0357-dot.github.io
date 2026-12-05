@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 400" width="560" height="400" role="img" aria-label="Sistema integral SoffCreative">
+  <defs>
+    <linearGradient id="gradCard" x1="0%" y1="100%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#0164FB"/>
+      <stop offset="100%" stop-color="#01BCFD"/>
+    </linearGradient>
+  </defs>
+  <rect width="560" height="400" rx="20" fill="#1E2E4F" stroke="#31487A" stroke-width="2"/>
+  <path d="M0 320 Q 180 260 360 310 T 560 280 L 560 400 L 0 400 Z" fill="url(#gradCard)" fill-opacity="0.22"/>
+  <line x1="130" y1="120" x2="280" y2="200" stroke="#01BCFD" stroke-width="2.5"/>
+  <line x1="430" y1="120" x2="280" y2="200" stroke="#0164FB" stroke-width="2.5"/>
+  <line x1="150" y1="290" x2="280" y2="200" stroke="#8FB3E2" stroke-width="2.5"/>
+  <line x1="410" y1="290" x2="280" y2="200" stroke="#01BCFD" stroke-width="2.5"/>
+  <rect x="210" y="156" width="140" height="88" rx="16" fill="#192338" stroke="#01BCFD" stroke-width="2"/>
+  <text x="280" y="196" text-anchor="middle" fill="#FFFFFF" font-family="Montserrat, Arial, sans-serif" font-weight="800" font-size="16">SoffCreative</text>
+  <text x="280" y="218" text-anchor="middle" fill="#01BCFD" font-family="Montserrat, Arial, sans-serif" font-weight="700" font-size="10" letter-spacing="1.5">ALIADO INTEGRAL</text>
+  <rect x="44" y="84" width="156" height="56" rx="12" fill="#192338" stroke="#31487A" stroke-width="1.5"/>
+  <text x="122" y="117" text-anchor="middle" fill="#FFFFFF" font-family="Montserrat, Arial, sans-serif" font-weight="700" font-size="13">Diseño &amp; Marca</text>
+  <rect x="360" y="84" width="156" height="56" rx="12" fill="#192338" stroke="#31487A" stroke-width="1.5"/>
+  <text x="438" y="117" text-anchor="middle" fill="#FFFFFF" font-family="Montserrat, Arial, sans-serif" font-weight="700" font-size="13">Web a Medida</text>
+  <rect x="54" y="264" width="156" height="56" rx="12" fill="#192338" stroke="#31487A" stroke-width="1.5"/>
+  <text x="132" y="297" text-anchor="middle" fill="#FFFFFF" font-family="Montserrat, Arial, sans-serif" font-weight="700" font-size="13">SEO &amp; Auditoría</text>
+  <rect x="350" y="264" width="156" height="56" rx="12" fill="#192338" stroke="#31487A" stroke-width="1.5"/>
+  <text x="428" y="297" text-anchor="middle" fill="#FFFFFF" font-family="Montserrat, Arial, sans-serif" font-weight="700" font-size="13">Estrategia Digital</text>
+</svg>

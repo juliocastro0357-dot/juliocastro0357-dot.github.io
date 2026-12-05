@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 430" width="1200" height="430" role="img" aria-label="SoffCreative Soluciones Digitales">
+  <defs>
+    <linearGradient id="gradCNeg" x1="15%" y1="85%" x2="85%" y2="15%">
+      <stop offset="0%" stop-color="#0164FB"/>
+      <stop offset="100%" stop-color="#01BCFD"/>
+    </linearGradient>
+    <linearGradient id="gradArcoNeg" x1="0%" y1="50%" x2="100%" y2="50%">
+      <stop offset="0%" stop-color="#01BCFD"/>
+      <stop offset="60%" stop-color="#0164FB"/>
+      <stop offset="100%" stop-color="#8FB3E2"/>
+    </linearGradient>
+  </defs>
+  <path fill="#FFFFFF" d="M 498 18 L 652 18 C 626 36 602 58 586 78 L 484 78 C 464 78 455 88 455 100 C 455 113 465 121 486 121 L 542 121 C 586 121 606 146 598 179 C 590 212 556 232 508 232 L 354 232 L 402 174 L 510 174 C 528 174 538 165 538 153 C 538 141 527 134 508 134 L 454 134 C 410 134 391 107 400 72 C 409 37 446 18 498 18 Z"/>
+  <path fill="url(#gradCNeg)" d="M 720 18 L 848 18 L 794 78 L 716 78 C 678 78 654 101 645 129 L 606 163 C 608 146 604 129 592 117 C 608 56 658 18 720 18 Z"/>
+  <path fill="url(#gradCNeg)" d="M 643 145 C 646 164 664 174 696 174 L 832 174 L 806 213 C 797 226 782 232 764 232 L 678 232 C 643 232 618 216 607 192 C 586 213 563 227 540 232 C 574 209 609 177 643 145 Z"/>
+  <g font-family="'Montserrat', 'Helvetica Neue', Arial, sans-serif" font-weight="800" font-size="94" letter-spacing="-2.5">
+    <text x="260" y="330" fill="#FFFFFF" font-style="italic">Soff</text>
+    <text x="454" y="330" fill="url(#gradCNeg)" font-style="italic">Creative</text>
+  </g>
+  <text x="600" y="378" text-anchor="middle" font-family="'Montserrat', 'Helvetica Neue', Arial, sans-serif" font-weight="700" font-size="25" letter-spacing="11" fill="#D9E1F1">SOLUCIONES DIGITALES</text>
+  <path fill="url(#gradArcoNeg)" d="M 392 422 Q 602 372 806 408 Q 602 387 392 422 Z"/>
+</svg>
